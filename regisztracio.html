@@ -12,39 +12,36 @@
         <a href="./bejelentkezes.html" class="gomb">Bejelentkezés</a>
         <a href="./regisztracio.html" class="gomb">Regisztráció</a>
     </header>
-
     <main>
         <div class="urlapdoboz"></div>
             <h1>Regisztráció</h1>
             <form action="#" method="post">
-                <label for="nev">Teljes név</label>
+                <label for="nev">Felhasználó név</label>
                 <input type="text" required>
                 <label for="email">E-mail cím</label>
                 <input type="email" required>
-                <label for="jelszo">Jelszó</label>
-                <input type="password" required>
+                <label for="jelszo">Jelszó (legalább 8 karakter)</label>
+                <input type="password" minlength="8" required>
+                <label for="jelszo2">Jelszó újra</label>
+                <input type="password" minlength="8" required>
+                <label for="meret">Cipőméret</label>
+                <select name="meret" id="meret">
+                    <option value="40">40</option>
+                    <option value="41">41</option>
+                    <option value="42">42</option>
+                    <option value="43">43</option>
+                    <option value="44">44</option>
+                    <option value="45">45</option>
+                </select>
+                <p class="jelolo">
+                    <input type="checkbox" required>
+                    <label for="adatkezeles">Elfogadom az adatkezelési tájékoztatót</label>
+                <button class="gomb"type="submit">Regisztráció</button>
             </form>
-
-    
-    E-mail cím
-    Jelszó (legalább 8 karakter)
-    Jelszó újra
-    Cipőméret
-    40
-    41
-    42
-    43
-    44
-    45
-    Elfogadom az adatkezelési tájékoztatót
-    Regisztráció
-
-    Már van fiókod? Jelentkezz be!
+            <p>Már van fiókod?<a href="./bejelentkezes.html">Jelentkezz be!</a></p>
     </main>
-
     <footer>
         &copy; 2026 SneakerZóna – Minden jog fenntartva.
-    </footer>
-    
+    </footer>  
 </body>
 </html>
